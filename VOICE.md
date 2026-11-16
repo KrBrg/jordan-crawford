@@ -315,3 +315,13 @@ Spoken (walking video, 2026-11-09):
 220. “Well, as Jeff Bezos says, your margin is my opportunity. Right?” — same
 221. “Thousand dollars the entire country. So think on that” — same
 222. “And that today is your margin. Peace.” — same
+
+### Long-form — Substack “Hops: Make AI Take More Steps” (2026-11-11) and “10 Free GTM Tricks and 10 Cheap Ones” (2026-11-13)
+223. “If your prospect could get your message by typing one question into ChatGPT, the message is worth nothing to them.” — https://edge.blueprintgtm.com/p/hops-make-ai-take-more-steps
+224. “That is a lot of hops, and it produces something no single question would.” — same
+225. “If you're selling to me, those hops add nothing to what you send me.” — same
+226. “You can identify the software on a company's website for $0 in data fees.” — https://edge.blueprintgtm.com/p/10-free-gtm-tricks-and-10-cheap-ones
+
+Spoken (hops video, quoted in the 2026-11-11 post):
+227. “You're trying to provide information to your prospective customers that the current best models are incapable of providing.” — https://edge.blueprintgtm.com/p/hops-make-ai-take-more-steps
+228. “model effort plus methodology plus madness” — same
