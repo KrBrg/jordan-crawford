@@ -325,3 +325,10 @@ Spoken (walking video, 2026-11-09):
 Spoken (hops video, quoted in the 2026-11-11 post):
 227. “You're trying to provide information to your prospective customers that the current best models are incapable of providing.” — https://edge.blueprintgtm.com/p/hops-make-ai-take-more-steps
 228. “model effort plus methodology plus madness” — same
+
+### Long-form — Substack “Your buyers aren't busy. Your message just isn't about them.” (2026-11-22) and “How to Filter and Sort the World on a $100 Budget” (2026-11-19)
+229. “Your buyers aren't ignoring you because they're busy. They're ignoring you because nothing in your message is about their day.” — https://edge.blueprintgtm.com/p/your-buyers-arent-busy-your-message
+230. “The stranger worked at that company.” — same
+231. “He'd been treating that as trivia instead of as the message.” — same
+232. “Eric pointed out they could have gone bowling for free. I'm still grateful they came.” — same
+233. “Good GTM engineering starts with deciding how to organize the possibilities.” — https://edge.blueprintgtm.com/p/how-to-filter-and-sort-the-world
