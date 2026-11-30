@@ -332,3 +332,8 @@ Spoken (hops video, quoted in the 2026-11-11 post):
 231. “He'd been treating that as trivia instead of as the message.” — same
 232. “Eric pointed out they could have gone bowling for free. I'm still grateful they came.” — same
 233. “Good GTM engineering starts with deciding how to organize the possibilities.” — https://edge.blueprintgtm.com/p/how-to-filter-and-sort-the-world
+
+
+### Site copy — blueprintgtm.com homepage (snapshot 2026-11-30)
+234. “Type your domain. I'll show you the accounts I'd go after, the problem I'd lead with, and the message I'd send.” — https://blueprintgtm.com
+235. “Your company website. That's all I need to start.” — https://blueprintgtm.com
