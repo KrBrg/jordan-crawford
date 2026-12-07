@@ -337,3 +337,16 @@ Spoken (hops video, quoted in the 2026-11-11 post):
 ### Site copy — blueprintgtm.com homepage (snapshot 2026-11-30)
 234. “Type your domain. I'll show you the accounts I'd go after, the problem I'd lead with, and the message I'd send.” — https://blueprintgtm.com
 235. “Your company website. That's all I need to start.” — https://blueprintgtm.com
+
+
+### Substack free parts (2026-12-02, 2026-12-04) and YT _1qzM8fTQdc (captions approx.)
+236. “A chat window doesn't count.” — https://edge.blueprintgtm.com/p/how-i-plan-to-build-an-agentic-business
+237. “I pay for a cheeseburger, you hand me the cheeseburger, and it's done. I don't come back a week later to say there weren't enough pickles.” — https://edge.blueprintgtm.com/p/how-i-plan-to-build-an-agentic-business
+238. “They don't have a good theory of mind about go-to-market.” — https://edge.blueprintgtm.com/p/how-i-plan-to-build-an-agentic-business
+239. “Active and responds are separate.” — https://edge.blueprintgtm.com/p/channel-picker-where-your-buyers
+240. “Claude can copy reasoning it can see. It can't copy a result.” — https://edge.blueprintgtm.com/p/office-hours-august-28th-send-them
+241. “Most outbound sounds like: "Hey, I see you have a wallet. Could I have what's inside it?" Imagine instead: "Hey, I like your wallet. Seems a little busted. I bought you a new one."” — https://edge.blueprintgtm.com/p/office-hours-august-28th-send-them
+242. “Boring things that work beat creative things that might.” — https://edge.blueprintgtm.com/p/office-hours-august-28th-send-them
+243. “at the ocean on a Monday just because I can be.” — https://www.youtube.com/watch?v=_1qzM8fTQdc
+244. “my most valuable asset is the thing I built tomorrow.” — https://www.youtube.com/watch?v=_1qzM8fTQdc
+245. “There's a lot more executors than people with good ideas.” — https://www.youtube.com/watch?v=_1qzM8fTQdc
