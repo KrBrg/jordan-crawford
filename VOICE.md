@@ -350,3 +350,17 @@ Spoken (hops video, quoted in the 2026-11-11 post):
 243. “at the ocean on a Monday just because I can be.” — https://www.youtube.com/watch?v=_1qzM8fTQdc
 244. “my most valuable asset is the thing I built tomorrow.” — https://www.youtube.com/watch?v=_1qzM8fTQdc
 245. “There's a lot more executors than people with good ideas.” — https://www.youtube.com/watch?v=_1qzM8fTQdc
+
+
+### Substack free parts (Office Hours posts 2026-12-07, 2026-12-11) and YT 7B2W0g2r5wo (captions approx.)
+246. “Which do you want your customers to get?” — https://edge.blueprintgtm.com/p/office-hours-october-23rd-replay
+247. “If something has never happened, there are usually a thousand reasons it won't.” — https://edge.blueprintgtm.com/p/office-hours-october-23rd-replay
+248. “A client who demands 100% without understanding that curve is like someone yelling at McDonald's to make a cheeseburger healthy.” — https://edge.blueprintgtm.com/p/office-hours-october-23rd-replay
+249. “That's like walking into an Apple store and offering an Android phone for a month.” — https://edge.blueprintgtm.com/p/office-hours-october-23rd-replay
+250. “If you want me to call these people, let me know.” — https://edge.blueprintgtm.com/p/office-hours-october-30th-the-worst
+251. “Past transactions are ground truth.” — https://edge.blueprintgtm.com/p/office-hours-october-30th-the-worst
+252. “I told him he'd described all the mechanics and none of the value.” — https://edge.blueprintgtm.com/p/office-hours-october-30th-the-worst
+253. “If it costs $1,000 in API calls to find one property that pays a $200,000 commission, that's a great trade.” — https://edge.blueprintgtm.com/p/office-hours-october-30th-the-worst
+254. “Say the word interstitial because people like No, no they don't.” — https://www.youtube.com/watch?v=7B2W0g2r5wo
+255. “If you get it wrong, who cares? You're not charging anything.” — https://www.youtube.com/watch?v=7B2W0g2r5wo
+256. “It's a beautiful day here in San Francisco. Come visit me.” — https://www.youtube.com/watch?v=7B2W0g2r5wo
