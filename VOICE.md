@@ -364,3 +364,14 @@ Spoken (hops video, quoted in the 2026-11-11 post):
 254. “Say the word interstitial because people like No, no they don't.” — https://www.youtube.com/watch?v=7B2W0g2r5wo
 255. “If you get it wrong, who cares? You're not charging anything.” — https://www.youtube.com/watch?v=7B2W0g2r5wo
 256. “It's a beautiful day here in San Francisco. Come visit me.” — https://www.youtube.com/watch?v=7B2W0g2r5wo
+
+### Substack free parts (2026-12-14, 2026-12-16)
+257. “Don't ask where Jev saves money on what you already do. Ask what you'd do if checking something cost nothing and took no time.” — https://edge.blueprintgtm.com/p/office-hours-november-6th-score-every
+258. “Don't offer. Do it.” — https://edge.blueprintgtm.com/p/office-hours-november-6th-score-every
+259. “Anyone can promise something. The value is in doing it, and if a company says no, you learn something.” — https://edge.blueprintgtm.com/p/office-hours-november-6th-score-every
+260. “I think selling to funds is a bad idea. If you do a great job for a fund, there's no 10x outcome for them, so there's no 10x payment for you.” — https://edge.blueprintgtm.com/p/office-hours-november-6th-score-every
+261. “Building cool things is easy now. The better question is: with perfect information about the world, which two data points would you connect where it's nearly certain that value comes out the other end?” — https://edge.blueprintgtm.com/p/office-hours-november-6th-score-every
+262. “The easiest way to screw this up is to go pull every head of corporate engineering in the United States.” — https://edge.blueprintgtm.com/p/dont-target-by-titles-do-this-instead
+263. “Keep the problem the same. Let the people change at every company.” — https://edge.blueprintgtm.com/p/dont-target-by-titles-do-this-instead
+264. “Sometimes the person you want to sell to works three departments over.” — https://edge.blueprintgtm.com/p/dont-target-by-titles-do-this-instead
+265. “I stop recording while it’s running because watching AI run is boring.” — https://edge.blueprintgtm.com/p/dont-target-by-titles-do-this-instead
