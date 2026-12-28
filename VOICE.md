@@ -375,3 +375,10 @@ Spoken (hops video, quoted in the 2026-11-11 post):
 263. “Keep the problem the same. Let the people change at every company.” — https://edge.blueprintgtm.com/p/dont-target-by-titles-do-this-instead
 264. “Sometimes the person you want to sell to works three departments over.” — https://edge.blueprintgtm.com/p/dont-target-by-titles-do-this-instead
 265. “I stop recording while it’s running because watching AI run is boring.” — https://edge.blueprintgtm.com/p/dont-target-by-titles-do-this-instead
+
+### Substack free parts (2026-12-21, 2026-12-22)
+266. “I sent 1,404 emails trying to get a pool business off the ground. I got 12 replies and closed zero deals.” — https://edge.blueprintgtm.com/p/agentic-business-of-one-month-1
+267. “I sent him all of that without finding out whether the guy would drive to Cape Coral.” — https://edge.blueprintgtm.com/p/agentic-business-of-one-month-1
+268. “I wanted to see if I could make money in an industry I know very little about, without selling to any of you, and have AI agents do most of the work.” — https://edge.blueprintgtm.com/p/agentic-business-of-one-month-1
+269. “So trust each tool's trend more than the exact gap between Claude and ChatGPT.” — https://edge.blueprintgtm.com/p/whos-winning-the-ai-adoption-race
+270. “If you sell to companies that use AI, this is a prospect list.” — https://edge.blueprintgtm.com/p/whos-winning-the-ai-adoption-race
